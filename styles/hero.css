@@ -1,0 +1,145 @@
+.hero-container{
+    color:white;
+    width: 100%;
+    height:100%;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-container .logo{
+    width:20rem;
+    height:20rem;
+    overflow:hidden;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    animation: heartbeat 3s ease-in-out infinite;
+}
+
+.hero-container .logo img{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+}
+
+@keyframes heartbeat {
+    0%{
+        transform: scale(1);
+    }
+    14%{
+        transform:scale(1.1);
+    }
+    28%{
+        transform:scale(1)
+    }
+    42%{
+        transform: scale(1.1);
+    }
+    70%{
+        transform:scale(1)
+    }
+    100%{
+        transform:scale(1)
+    }
+}
+
+
+
+
+.hero-container h1{
+    font-size: 5rem;
+    color: var(--primary)
+}
+.hero-container p{
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    margin-top: -1rem;
+}
+
+.hero-container .call-to-action{
+    margin-top: 1rem;
+    width:100%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:1rem;
+}
+.hero-container .call-to-action a{
+    font-size:.8rem;
+    text-decoration: none;
+    color:black;
+    background:var(--primary);
+    padding:.5rem 3rem;
+    border-radius:.5rem;
+    transition: 400ms all ease-in-out;
+}
+
+.hero-container .call-to-action a:hover{
+    background:var(--dark-primary);
+    transition: 400ms all ease-in-out;
+    color:white;
+}
+
+
+@media screen and (max-width:600px){
+    .hero-container{
+    color:white;
+    width: 100%;
+    height:100%;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-container .logo{
+    width:20rem;
+    height:20rem;
+    overflow:hidden;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    animation: heartbeat 3s ease-in-out infinite;
+}
+
+.hero-container .logo img{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+}
+.hero-container h1{
+    font-size: 3rem;
+    color: var(--primary)
+}
+.hero-container p{
+    font-size: 1rem;
+    letter-spacing: 1px;
+    margin-top: -1rem;
+}
+
+.hero-container .call-to-action{
+    margin-top: 1rem;
+    width:100%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:1rem;
+}
+.hero-container .call-to-action a{
+    font-size:.8rem;
+    text-decoration: none;
+    color:black;
+    background:var(--primary);
+    padding:.5rem 3rem;
+    border-radius:.5rem;
+    transition: 400ms all ease-in-out;
+}
+
+.hero-container .call-to-action a:hover{
+    background:var(--dark-primary);
+    transition: 400ms all ease-in-out;
+    color:white;
+}
+}
